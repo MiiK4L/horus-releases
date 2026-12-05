@@ -6,6 +6,20 @@
     <description>Mises à jour de Horus</description>
     <language>fr</language>
     <item>
+      <title>Horus 2.6.2</title>
+      <pubDate>Sat, 05 Dec 2026 21:35:05 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>2.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Corrections de la 2.6.2</h3>
+<ul><li><b>Mises à jour Homebrew plus lisibles</b> : une barre montre le pourcentage du fichier en cours de téléchargement, avec le temps écoulé. Une grosse app comme FreeCAD peut prendre de longues minutes : on voit maintenant que ça avance.</li><li><b>Étapes en français</b> : téléchargement, installation, mise de côté de l&#x27;ancienne version, nettoyage.</li></ul>
+<h3>Installation</h3>
+<p>Glissez Horus dans Applications. Premier lancement : <b>Réglages Système › Confidentialité et sécurité › « Ouvrir quand même »</b>. Mole est nécessaire : <code>brew install mole</code>.</p>
+      ]]></description>
+      <enclosure url="https://github.com/MiiK4L/horus-releases/releases/download/v2.6.2/Horus-2.6.2.dmg" sparkle:edSignature="QqgO5a0O41zJZIr1Z1gZCq3YNvo5jNqF2m26bLjssGIGHdJ9MeZXaDUM71t85L9L1wxC0fwGyr+hXyJklMdBDQ==" length="6335177" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Horus 2.6.1</title>
       <pubDate>Mon, 23 Nov 2026 15:55:06 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
