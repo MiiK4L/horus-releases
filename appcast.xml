@@ -6,6 +6,21 @@
     <description>Mises à jour de Horus</description>
     <language>fr</language>
     <item>
+      <title>Horus 2.6.3</title>
+      <pubDate>Sat, 19 Dec 2026 10:54:26 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>2.6.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Corrections de la 2.6.3</h3>
+<ul><li><b>Le Nettoyage ne reste plus bloqué sur « Artefacts de projets »</b> : avec certaines versions de Mole, cette dernière étape (qui ne fait que repérer des dossiers de compilation, sans rien supprimer) pouvait tourner sans fin. Horus l&#x27;écourte après 40 secondes de silence et affiche les résultats.</li><li><b>« Arrêter » fonctionne vraiment</b> : Mole et tout ce qu&#x27;il a lancé s&#x27;arrêtent, sans avoir à forcer la fermeture de Horus. Les catégories déjà analysées restent affichées.</li><li><b>Avis en cas d&#x27;attente</b> : si Mole ne donne plus de nouvelles pendant 2 minutes, Horus le signale.</li></ul>
+<p>Conseil : gardez Mole à jour (écran Mises à jour, ou <code>brew upgrade mole</code>).</p>
+<h3>Installation</h3>
+<p>Glissez Horus dans Applications. Premier lancement : <b>Réglages Système › Confidentialité et sécurité › « Ouvrir quand même »</b>. Mole est nécessaire : <code>brew install mole</code>.</p>
+      ]]></description>
+      <enclosure url="https://github.com/MiiK4L/horus-releases/releases/download/v2.6.3/Horus-2.6.3.dmg" sparkle:edSignature="ZPRACDz4L4ZSyuKQZe0LoRmqHlUuKnIyBiITelR1zy72CJWm/44U5o0L916IsA/C/pxrfLsaRMy20oVZJfzBAA==" length="6350405" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Horus 2.6.2</title>
       <pubDate>Sat, 05 Dec 2026 21:35:05 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
