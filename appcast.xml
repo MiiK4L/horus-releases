@@ -6,6 +6,20 @@
     <description>Mises à jour de Horus</description>
     <language>fr</language>
     <item>
+      <title>Horus 2.6.4</title>
+      <pubDate>Sat, 19 Dec 2026 11:31:33 GMT</pubDate>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>2.6.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Corrections de la 2.6.4</h3>
+<ul><li><b>Le Nettoyage se termine toujours</b> : une fois Mole terminé, Horus clôt l&#x27;opération en quelques secondes au plus, même si quelque chose traîne en arrière-plan. Plus d&#x27;écran « Nettoyage en cours… » qui reste affiché alors que tout est fini.</li><li><b>Garde-fous actifs aussi en nettoyage complet (admin)</b> : les animations d&#x27;attente de Mole ne sont plus prises pour de l&#x27;activité. Une étape « Artefacts de projets » bloquée est donc écourtée après 40 secondes, et l&#x27;avis après 2 minutes sans nouvelles s&#x27;affiche aussi dans ce mode.</li></ul>
+<h3>Installation</h3>
+<p>Glissez Horus dans Applications. Premier lancement : <b>Réglages Système › Confidentialité et sécurité › « Ouvrir quand même »</b>. Mole est nécessaire : <code>brew install mole</code>.</p>
+      ]]></description>
+      <enclosure url="https://github.com/MiiK4L/horus-releases/releases/download/v2.6.4/Horus-2.6.4.dmg" sparkle:edSignature="hRw1YelqAJwuTSGi856hm1JLVWqmTLtfIzFC2BJKWjRlcGXQ1Bk5VLdGMzLmDsGj0bYabYeIgfBX+5EZfSOJDw==" length="6352558" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Horus 2.6.3</title>
       <pubDate>Sat, 19 Dec 2026 10:54:26 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
