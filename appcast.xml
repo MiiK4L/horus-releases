@@ -6,6 +6,22 @@
     <description>Mises à jour de Horus</description>
     <language>fr</language>
     <item>
+      <title>Horus 2.7</title>
+      <pubDate>Fri, 25 Dec 2026 20:53:26 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Horus s&#x27;allège</h3>
+<ul><li><b>App 2,5 fois plus petite</b> : 6 Mo au lieu de 15, avec toutes les fonctions.</li><li><b>Analyses bien moins gourmandes</b> : les anneaux animés sont confiés à macOS. Pendant une analyse, Horus passe d&#x27;environ 32 % d&#x27;un cœur à environ 2 % (mesuré sur un Mac Apple Silicon).</li><li><b>Fenêtre cachée, travail en pause</b> : quand une autre fenêtre recouvre Horus, il ne redessine plus rien et suspend les relevés inutiles. Il passe d&#x27;environ 15 % d&#x27;un cœur à environ 2 %.</li><li><b>Mode économie d&#x27;énergie respecté</b> : les relevés sont deux fois moins fréquents quand il est activé.</li><li><b>Score de santé</b> : il se rafraîchit toutes les 20 secondes. Le processeur et la mémoire restent en direct.</li></ul>
+<h3>Corrections</h3>
+<ul><li>Le modèle du Mac ne disparaît plus de l&#x27;accueil.</li><li>Le menu Températures affiche tous les capteurs dès l&#x27;ouverture.</li><li>« Needs Attention » est traduit : « À surveiller ».</li></ul>
+<h3>Installation</h3>
+<p>Glissez Horus dans Applications. Premier lancement : <b>Réglages Système › Confidentialité et sécurité › « Ouvrir quand même »</b>. Mole est nécessaire : <code>brew install mole</code>.</p>
+      ]]></description>
+      <enclosure url="https://github.com/MiiK4L/horus-releases/releases/download/v2.7/Horus-2.7.dmg" sparkle:edSignature="64LQ46hJtIVD1yxNrmT7a9N8/1Ewqv4MsGbe0h+omRRx5Kt6BjVlLex12jfIHuGEO4VBx1YmQpVmU8SQOOAMCQ==" length="4638478" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Horus 2.6.4</title>
       <pubDate>Sat, 19 Dec 2026 11:31:33 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
